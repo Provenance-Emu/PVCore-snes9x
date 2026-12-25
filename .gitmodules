@@ -1,0 +1,6 @@
+[submodule "libretro-snes9x"]
+	path = libretro-snes9x
+	url = https://github.com/libretro/snes9x.git
+[submodule "snes9x-src"]
+	path = snes9x-src
+	url = https://github.com/Provenance-Emu/snes9x.git
